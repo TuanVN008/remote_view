@@ -1,0 +1,9 @@
+bash /home/hlbots-next---matbao/deploy.sh
+
+cd "d:\tool\hlbots-next - matbao".\deploy.ps1
+
+cat /home/hlbots-next---matbao/Remote\ App/stream_config.json
+sudo fuser -k 3000/tcp
+cd /home/hlbots-next---matbao
+python "Remote App\Remote.py"
+@Anhtuan0810
